@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 650" role="img" aria-labelledby="title desc">
+  <title id="title">SCALE VIBE digital website and online store</title>
+  <desc id="desc">A three dimensional laptop displaying a website and ecommerce products, surrounded by digital service cards.</desc>
+  <defs>
+    <linearGradient id="frame" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#adbcfa"/><stop offset=".43" stop-color="#7850a7"/><stop offset="1" stop-color="#3d2464"/></linearGradient>
+    <linearGradient id="base" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#d2ddff"/><stop offset=".46" stop-color="#6976b1"/><stop offset="1" stop-color="#3a2455"/></linearGradient>
+    <linearGradient id="site" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fbfcff"/><stop offset="1" stop-color="#f2eafa"/></linearGradient>
+    <linearGradient id="product" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#bdc7ff"/><stop offset="1" stop-color="#dec6f7"/></linearGradient>
+    <linearGradient id="product2" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e1befb"/><stop offset="1" stop-color="#b8c5ff"/></linearGradient>
+    <linearGradient id="purple" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#7041d2"/><stop offset="1" stop-color="#a86cdb"/></linearGradient>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#c39aff"/><stop offset="1" stop-color="#7041d2"/></linearGradient>
+    <filter id="shadow"><feDropShadow dx="0" dy="25" stdDeviation="25" flood-color="#020716" flood-opacity=".58"/></filter>
+    <filter id="glow"><feGaussianBlur stdDeviation="28"/></filter>
+  </defs>
+  <ellipse cx="448" cy="545" rx="300" ry="65" fill="#8a56d5" opacity=".26" filter="url(#glow)"/>
+  <circle cx="460" cy="315" r="260" fill="none" stroke="#ad83e8" stroke-opacity=".22" stroke-width="2"/>
+  <circle cx="460" cy="315" r="205" fill="none" stroke="#caa8f5" stroke-opacity=".18" stroke-width="2" stroke-dasharray="6 13"/>
+  <path d="M95 225c50-128 191-216 343-195M720 518c79-45 123-111 131-182" fill="none" stroke="#c099f3" stroke-opacity=".5" stroke-width="2"/>
+  <g filter="url(#shadow)" transform="translate(112 110) rotate(-4 332 230)">
+    <rect x="30" y="5" width="655" height="420" rx="22" fill="url(#frame)" stroke="#c8d4ff" stroke-opacity=".75" stroke-width="3"/>
+    <rect x="46" y="21" width="623" height="389" rx="9" fill="url(#site)"/>
+    <circle cx="357" cy="14" r="3" fill="#182047"/>
+    <path d="M0 426h715l-45 29H44z" fill="url(#base)" stroke="#b9c9f4" stroke-opacity=".7"/>
+    <path d="M44 455h626q-24 11-68 12H112q-44-1-68-12" fill="#4d316c"/>
+    <path d="M282 427h150l-16 10H298z" fill="#73538e" opacity=".7"/>
+    <rect x="46" y="21" width="623" height="48" rx="9" fill="#eee3fa"/>
+    <circle cx="64" cy="46" r="5" fill="#af93d7"/><circle cx="81" cy="46" r="5" fill="#d5bff0"/><circle cx="98" cy="46" r="5" fill="#e6d8f7"/>
+    <rect x="182" y="33" width="350" height="26" rx="13" fill="#fafbff"/>
+    <text x="357" y="51" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" letter-spacing="3" fill="#775b9b">SCALE VIBE</text>
+    <rect x="66" y="86" width="583" height="42" rx="7" fill="#fff"/>
+    <text x="84" y="113" font-family="Arial,sans-serif" font-weight="800" font-size="19" letter-spacing="1" fill="#4d2d77">SCALE VIBE</text>
+    <text x="530" y="112" font-family="Arial,sans-serif" font-weight="700" font-size="11" fill="#777da3">WEB   STORE   AI</text>
+    <rect x="66" y="143" width="283" height="246" rx="14" fill="#f7f0fc"/>
+    <text x="86" y="182" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="2" fill="#8366a8">DIGITAL GROWTH AGENCY</text>
+    <text x="86" y="230" font-family="Arial,sans-serif" font-size="31" font-weight="800" fill="#4a2d74">BUILD YOUR</text>
+    <text x="86" y="269" font-family="Arial,sans-serif" font-size="31" font-weight="800" fill="#4a2d74">DIGITAL</text>
+    <text x="86" y="308" font-family="Arial,sans-serif" font-size="31" font-weight="800" fill="#7041d2">FUTURE.</text>
+    <rect x="86" y="334" width="134" height="32" rx="8" fill="url(#purple)"/>
+    <text x="153" y="355" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" font-weight="700" fill="#fff">EXPLORE SERVICES</text>
+    <rect x="364" y="143" width="285" height="246" rx="14" fill="#fff"/>
+    <text x="382" y="168" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#363b7d">ONLINE STORE</text>
+    <text x="601" y="168" font-family="Arial,sans-serif" font-size="11" fill="#777fac">NEW COLLECTION</text>
+    <rect x="382" y="183" width="119" height="89" rx="10" fill="url(#product)"/>
+    <rect x="513" y="183" width="119" height="89" rx="10" fill="url(#product2)"/>
+    <rect x="382" y="286" width="119" height="89" rx="10" fill="url(#product2)"/>
+    <rect x="513" y="286" width="119" height="89" rx="10" fill="url(#product)"/>
+    <path d="M425 198h33l13 58h-59z" fill="#766ad8"/><path d="M551 199h42l13 57h-68z" fill="#ad83dc"/>
+    <rect x="410" y="307" width="61" height="49" rx="9" fill="#ad78d4"/><rect x="543" y="306" width="58" height="52" rx="11" fill="#8250b8"/>
+  </g>
+  <g font-family="Arial,sans-serif" font-weight="700" filter="url(#shadow)">
+    <rect x="643" y="68" width="207" height="70" rx="17" fill="#382053" stroke="#9aaffd" stroke-opacity=".7"/>
+    <rect x="659" y="84" width="39" height="39" rx="10" fill="url(#blue)"/><text x="678" y="111" text-anchor="middle" font-size="22" fill="#fff">✓</text>
+    <text x="711" y="100" font-size="15" fill="#fff">Meta Business</text><text x="711" y="118" font-size="10" font-weight="400" fill="#a9c5f5">Verification support</text>
+    <rect x="41" y="445" width="191" height="70" rx="17" fill="#382053" stroke="#9aaffd" stroke-opacity=".7"/>
+    <rect x="57" y="461" width="39" height="39" rx="10" fill="url(#purple)"/><text x="76" y="489" text-anchor="middle" font-size="23" fill="#fff">✦</text>
+    <text x="110" y="478" font-size="15" fill="#fff">AI Automation</text><text x="110" y="496" font-size="10" font-weight="400" fill="#a9c5f5">Smart workflows</text>
+    <rect x="665" y="466" width="195" height="70" rx="17" fill="#382053" stroke="#9aaffd" stroke-opacity=".7"/>
+    <rect x="681" y="482" width="39" height="39" rx="10" fill="url(#blue)"/><text x="700" y="509" text-anchor="middle" font-size="22" fill="#fff">▣</text>
+    <text x="733" y="499" font-size="15" fill="#fff">E-Commerce</text><text x="733" y="517" font-size="10" font-weight="400" fill="#a9c5f5">Web and store design</text>
+  </g>
+  <circle cx="153" cy="101" r="5" fill="#e4bfff"/><circle cx="764" cy="319" r="6" fill="#d2a8f6"/><circle cx="123" cy="352" r="4" fill="#d5b5f6"/>
+<g font-family="Arial,sans-serif" font-weight="700" filter="url(#shadow)"><rect x="38" y="92" width="224" height="70" rx="17" fill="#382053" stroke="#b791e6" stroke-opacity=".8"/><rect x="54" y="108" width="39" height="39" rx="10" fill="url(#purple)"/><text x="73" y="135" text-anchor="middle" font-size="22" fill="#fff">↗</text><text x="106" y="124" font-size="15" fill="#fff">Paid Advertising</text><text x="106" y="142" font-size="10" font-weight="400" fill="#e0c8f5">Google · Meta · TikTok</text></g></svg>
